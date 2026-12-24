@@ -12,8 +12,8 @@ Observed directly on WorkBuddy desktop builds (`2026-12-23`):
 
 | Configuration Surface | Expected URL Format | Advanced Toggle (`OpenAI Responses API`) | Persistence / Reload Behavior |
 | :--- | :--- | :--- | :--- |
-| **GUI (`Settings → Models → Add Model → Custom`)** | `https://<gateway>/v1` | Keep **unchecked** for standard OpenAI Chat routing (tested on `gpt-6.3-astra`, `gpt-6.2-sol`) | Full client restart required before selecting under **Custom Models** in a new chat |
-| **Local JSON (`%USERPROFILE%\.workbuddy\models.json` or `~/.workbuddy/models.json`)** | `https://<gateway>/v1/chat/completions` | Controlled via endpoint path and model flags (`supportsToolCall: true`) | Stored locally on disk; never uploaded in plaintext |
+| **GUI (`Settings → Models → Add Model → Custom`)** | `https://<gateway>/v1` (e.g. GetAPI global `https://api.getapi.pro/v1` or mainland-China direct `https://cnapi.getapi.pro/v1`) | Keep **unchecked** for standard OpenAI Chat routing (tested on `gpt-6.3-astra`, `gpt-6.2-sol`) | Full client restart required before selecting under **Custom Models** in a new chat |
+| **Local JSON (`%USERPROFILE%\.workbuddy\models.json` or `~/.workbuddy/models.json`)** | `https://<gateway>/v1/chat/completions` (e.g. `https://api.getapi.pro/v1/chat/completions`) | Controlled via endpoint path and model flags (`supportsToolCall: true`) | Stored locally on disk; never uploaded in plaintext |
 
 ### Credit-Isolation Checklist (Preventing Built-In Credit Drain)
 1. **Main Chat Model:** Restart WorkBuddy, open a new conversation, and pick the model under the bottom **Custom Models** group (do not leave old conversations on built-in entries).
